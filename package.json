@@ -1,11 +1,8 @@
 {
   "name": "fib-jieba",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "fibjs binding for jieba.",
   "main": "index.js",
-  "scripts": {
-    "install": "node-pre-gyp install"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/querycatai/fib-jieba.git"
@@ -23,8 +20,5 @@
     "remote_path": "{version}",
     "package_name": "{module_name}-{platform}-{arch}-release.tar.gz",
     "host": "https://github.com/querycatai/fib-jieba/releases/download/"
-  },
-  "dependencies": {
-    "@mapbox/node-pre-gyp": "^1.0.11"
   }
 }
