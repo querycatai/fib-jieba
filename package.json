@@ -1,6 +1,6 @@
 {
   "name": "fib-jieba",
-  "version": "1.2.0",
+  "version": "2.1.0",
   "description": "fibjs binding for jieba.",
   "main": "index.js",
   "repository": {
