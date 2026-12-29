@@ -1,8 +1,11 @@
 {
   "name": "fib-jieba",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "fibjs binding for jieba.",
   "main": "index.js",
+  "scripts": {
+    "install": "node install.js"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/querycatai/fib-jieba.git"
