@@ -154,6 +154,19 @@ jobs:
         with:
           submodules: "recursive"
 
+      - name: Set up QEMU
+        # ubuntu-latest is moving to Ubuntu 26.04, where `qemu-user-static` is
+        # only a virtual package: the apt install in actions-env.sh fails and
+        # leaves the runner with no binfmt handler.  Cross architecture jobs
+        # then die with an exec format error (alpine/arm64 cannot even start
+        # its arm64 build image).  Register the static emulators before
+        # actions-env.sh so that the android/arm64 handler it re-registers is
+        # already present.
+        if: runner.os == 'Linux'
+        uses: docker/setup-qemu-action@v4
+        with:
+          platforms: all
+
       - name: Setup the environment
         shell: bash
         run: . ./fib-addon/build_tools/scripts/actions-env.sh
